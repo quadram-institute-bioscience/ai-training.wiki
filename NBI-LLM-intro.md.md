@@ -1,7 +1,5 @@
 # Introduction to Large Language Models in Research
-
-# Introduction to Large Language Models in Research (Hands-on)
-
+ 
 | **Aspect** | **Details** |
 |------------|-------------|
 | **Target Audience** | Everyone at NBI (students, researchers, staff) |
@@ -10,10 +8,9 @@
 | **Attendees** | 6 - 18 participants |
 | **Structure** | Frontal lectures alternated to group activities |
 
-## Brief Summary
+### Brief Summary
 What are the foundations of Large Language Models (LLMs) and how do they generate text for us; Accuracy and limitations of LLMs; Ethical and integrity considerations; Privacy concerns and local use of LLMs; AI-powered literature mining tools; Overview of coding assistants and coding agents.
 
-## Learning Outcomes
 After the course, learners will be able to:
 
 | # | **Learning Outcome** |
