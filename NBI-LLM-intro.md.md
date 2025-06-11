@@ -1,6 +1,29 @@
-# Introduction to Large Language Models
+# Introduction to Large Language Models in Research
 
-## Introduction
+## Target Audience
+
+Everyone at NBI (students, researchers, staff)
+
+## Brief Summary
+What are the foundations of Large Language Models (LLMs) and how do they generate text for us; Accuracy and limitations of LLMs; Ethical and integrity considerations; Privacy concerns and local use of LLMs; AI-powered literature mining tools; Overview of coding assistants and coding agents.
+
+## Structure (Modules/Lessons)
+Frontal lectures alternated to group activities
+
+## Course Details
+- **Attendees:** 6 - 18 participants
+- **Duration:** 2.0 hours
+- **Format:** Classroom
+
+## Learning Outcomes
+After the course, learners will be able to:
+
+1. Critically evaluate LLM outputs by identifying potential hallucinations, biases, and knowledge limitations
+2. Make informed decisions about data privacy, academic integrity, and appropriate use of AI in scholarly work
+3. Select appropriate deployment models (local vs. cloud) based on data sensitivity and privacy requirements
+4. Effectively prompt and utilize generative AI tools (Claude, ChatGPT, Perplexity) for research-appropriate tasks
+5. Utilise literature mining AI-powered tools (such as Elicit) and understand their limitations
+6. Leverage coding assistants to generate, debug, and optimize code for research tasks
 
 ## Before
 
